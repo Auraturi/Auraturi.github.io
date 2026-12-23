@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teodoro (Ted) Cui</title>
+<meta name="description" content="Portfolio of Teodoro (Ted) Cui, an electrical engineering student at BCIT: a remote-controlled forklift, a colour ball sorter and an FPGA drawing system.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2316181c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd21f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="yellow" aria-label="Main">
+  <a class="name" href="index.html">Teodoro (Ted) Cui</a>
+  <a href="forklift.html">Forklift</a>
+  <a href="ball-sorter.html">Ball sorter</a>
+  <a href="sky-painter.html">Sky Painter</a>
+</nav>
+<main>
+<section class="band yellow hero two">
+  <div>
+    <h1>I write the code that makes hardware move, see and respond.</h1>
+    <p class="lead">I'm Ted Cui, an electrical engineering student at BCIT. I work in C++, C and SystemVerilog, on Raspberry Pi, microcontrollers and FPGAs.</p>
+  </div>
+  <img src="media/forklift-build.jpg" width="1500" height="1439" alt="Small white forklift robot with six lifting forks, yellow wheels, a Raspberry Pi and a webcam on top">
+</section>
+
+<section class="band">
+  <h2>Projects</h2>
+  <div class="cards">
+    <a class="card" href="forklift.html"><img src="media/forklift-demo-poster.jpg" width="1280" height="504" alt="Forklift robot collecting packages from a small shelf" loading="lazy"><h3>Remote-controlled forklift</h3><p>Picks up packages with six lifts while streaming live video. C++ on a Raspberry Pi and a PC.</p></a>
+    <a class="card" href="ball-sorter.html"><img src="media/sorter-demo-poster.jpg" width="1280" height="720" alt="Ball sorter built from toy bricks and tubes, with a camera and a Raspberry Pi" loading="lazy"><h3>Colour ball sorter</h3><p>A camera checks each ball, and three servos send it to the right bin. C++ and OpenCV.</p></a>
+    <a class="card" href="sky-painter.html"><img src="media/sky-star.jpg" width="1500" height="845" alt="Smiling star drawn in orange dots on a monitor" loading="lazy"><h3>Sky Painter</h3><p>Draw in the air with a light and see it on a screen. SystemVerilog on an FPGA.</p></a>
+  </div>
+</section>
+
+<section class="band pale two top">
+  <div>
+    <h2>Skills used in these projects</h2>
+    <dl class="facts">
+      <dt>Languages</dt><dd>C++, C, SystemVerilog</dd>
+      <dt>Hardware</dt><dd>Raspberry Pi, Tiva C (TM4C123) microcontroller, Cyclone V FPGA, servos, DC motors, cameras</dd>
+      <dt>Techniques</dt><dd>Image processing with OpenCV, network control and video, multithreading, PWM, VGA output, hardware debugging</dd>
+      <dt>Tools</dt><dd>Visual Studio, Code::Blocks, Quartus, Git, Digilent Analog Discovery 2</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>Other work</h2>
+    <h3>Snake and Space Invaders</h3>
+    <p>Two games in C++, played with the joystick and buttons on a microcontroller board.</p>
+    <h3>Light-sensor data logger</h3>
+    <p>A C program for a Tiva C microcontroller. It reads a light sensor over I<sup>2</sup>C and draws the readings as a graph on a small LCD.</p>
+  </div>
+</section>
+</main>
+<footer class="band dark">
+  <p>Teodoro (Ted) Cui, electrical engineering student at BCIT. <a href="https://github.com/Auraturi">GitHub: Auraturi</a></p>
+</footer>
+</body>
+</html>

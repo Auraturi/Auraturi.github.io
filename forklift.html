@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote-controlled forklift - Ted Cui</title>
+<meta name="description" content="A remote-controlled forklift with six lifts and live video, written in C++ for a Raspberry Pi and a PC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2316181c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd21f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="yellow" aria-label="Main">
+  <a class="name" href="index.html">Teodoro (Ted) Cui</a>
+  <a href="forklift.html" aria-current="page">Forklift</a>
+  <a href="ball-sorter.html">Ball sorter</a>
+  <a href="sky-painter.html">Sky Painter</a>
+</nav>
+<main>
+<section class="band yellow hero">
+  <h1>Remote-controlled forklift</h1>
+  <p class="lead">A small robot that moves packages between shelves, driven from a PC over live video.</p>
+</section>
+
+<section class="band two">
+  <figure><video controls muted loop playsinline preload="metadata" width="1280" height="504" poster="media/forklift-demo-poster.jpg" aria-label="Video, no sound: the forklift collects packages from a shelf and drives them to another shelf"><source src="media/forklift-demo.mp4" type="video/mp4"></video></figure>
+  <dl class="facts">
+    <dt>When</dt><dd>April to May 2025</dd>
+    <dt>Team</dt><dd>Two people, BCIT course project</dd>
+    <dt>Built with</dt><dd>C++, OpenCV, Raspberry Pi, TCP networking, servos, DC motors</dd>
+  </dl>
+</section>
+
+<section class="band pale two top">
+  <div>
+    <h2>What I did</h2>
+    <ul>
+      <li>Wrote the Raspberry Pi program for the wheels, six lifts and camera</li>
+      <li>Added live video from the forklift and an overhead camera</li>
+      <li>Built the keyboard and on-screen controls</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What my partner did</h2>
+    <ul>
+      <li>Designed the 3D-printed body and lifts</li>
+      <li>Started the automatic driving, which we both worked on</li>
+    </ul>
+    <p>The networking code is adapted from course examples.</p>
+  </div>
+</section>
+
+<section class="band two">
+  <figure><img src="media/forklift-controls.jpg" width="1045" height="890" alt="Control screen with a button to raise and lower each of six lifts, a window for the forklift camera and an overhead view of the course" loading="lazy"><figcaption>Redrawn from the original code. The overhead view came from the course.</figcaption></figure>
+  <div>
+    <h2>The control screen</h2>
+    <p>Buttons raise and lower each lift, or all six at once. Two live views show where the forklift is going.</p>
+  </div>
+</section>
+
+<section class="band pale">
+  <h2>How it works</h2>
+  <ol class="flow">
+  <li><b>PC</b>Driver presses a key or button</li>
+  <li><b>Network</b>Sends the command</li>
+  <li><b>Raspberry Pi</b>Runs the motors and servos</li>
+  <li><b>Forklift</b>Moves and sends back video</li>
+</ol>
+</section>
+
+<section class="band">
+  <h2>A problem I solved</h2>
+  <p>Running two cameras made the video slow, and holding a key sent the same command over and over. I adjusted the delays, sent smaller images, and made each key press send only one command.</p>
+</section>
+
+<section class="band pale two">
+  <figure><video controls muted loop playsinline preload="metadata" width="1280" height="720" poster="media/forklift-first-poster.jpg" aria-label="Video, no sound: the forklift starts, collects its first packages and delivers them to another shelf"><source src="media/forklift-first.mp4" type="video/mp4"></video><figcaption>From the start to the first delivery</figcaption></figure>
+  <div>
+    <h2>What I would improve</h2>
+    <ul>
+      <li><strong>Lifts:</strong> one did not rise high enough. I would test every lift with a package on it.</li>
+      <li><strong>Automatic driving:</strong> repeating a recorded drive was not accurate. I would use stepper motors or wheel sensors.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band photos">
+  <figure><img src="media/forklift-build.jpg" width="1500" height="1439" alt="Finished forklift with six white lifts at the front" loading="lazy"><figcaption>The finished forklift</figcaption></figure>
+  <figure><img src="media/forklift-wiring.jpg" width="1500" height="845" alt="Raspberry Pi with many loose wires beside a neat blue circuit board" loading="lazy"><figcaption>Wiring during the build</figcaption></figure>
+  <figure><img src="media/forklift-chassis.jpg" width="1290" height="1500" alt="Printed white base with a Raspberry Pi, battery and black wheel" loading="lazy"><figcaption>The base partway through</figcaption></figure>
+</section>
+</main>
+<footer class="band dark">
+  <p>Teodoro (Ted) Cui, electrical engineering student at BCIT. <a href="https://github.com/Auraturi">GitHub: Auraturi</a></p>
+</footer>
+</body>
+</html>

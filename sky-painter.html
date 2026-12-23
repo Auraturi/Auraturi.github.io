@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Painter - Ted Cui</title>
+<meta name="description" content="An FPGA drawing system: wave a light in front of a camera and the drawing appears on a VGA monitor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2316181c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffd21f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="yellow" aria-label="Main">
+  <a class="name" href="index.html">Teodoro (Ted) Cui</a>
+  <a href="forklift.html">Forklift</a>
+  <a href="ball-sorter.html">Ball sorter</a>
+  <a href="sky-painter.html" aria-current="page">Sky Painter</a>
+</nav>
+<main>
+<section class="band yellow hero">
+  <h1>Sky Painter</h1>
+  <p class="lead">Wave a light in the air and your drawing appears on a monitor.</p>
+</section>
+
+<section class="band two">
+  <figure><img src="media/sky-figures.jpg" width="1500" height="835" alt="Two figures drawn in yellow dots on a dark screen"><figcaption>Drawn in the air with a green LED wand</figcaption></figure>
+  <dl class="facts">
+    <dt>When</dt><dd>March to April 2026</dd>
+    <dt>Team</dt><dd>Two people, BCIT course project</dd>
+    <dt>Built with</dt><dd>SystemVerilog, Quartus, Cyclone V FPGA, OV7670 camera, VGA</dd>
+  </dl>
+</section>
+
+<section class="band pale two top">
+  <div>
+    <h2>What I did</h2>
+    <ul>
+      <li>Read the camera data and found the brightest point in each frame</li>
+      <li>Set up the memory that stores the drawing in five colours</li>
+      <li>Connected the parts of the design together</li>
+      <li>Built the LED wand by hand</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What my partner did</h2>
+    <ul>
+      <li>Much of the VGA display</li>
+    </ul>
+    <p>We planned the design ourselves. AI often helped write the code, and we modified and debugged it.</p>
+  </div>
+</section>
+
+<section class="band">
+  <h2>How it works</h2>
+  <ol class="flow">
+  <li><b>Camera</b>Sends the picture</li>
+  <li><b>Find the light</b>Picks the brightest pixel</li>
+  <li><b>Memory</b>Stores a dot there</li>
+  <li><b>Monitor</b>Shows every dot</li>
+</ol>
+</section>
+
+<section class="band pale">
+  <h2>A problem we worked around</h2>
+  <p>The camera ignored several of our settings. Its picture still showed the brightness of each pixel, which was all we needed, so we used that. Next, I would fix the settings so it works in normal light.</p>
+</section>
+
+<section class="band photos">
+  <figure><img src="media/sky-hardware.jpg" width="1500" height="938" alt="FPGA board with camera, VGA adapter, red button board and lit wand" loading="lazy"><figcaption>The full system</figcaption></figure>
+  <figure><img src="media/sky-wand.jpg" width="1500" height="845" alt="Homemade wand with a glowing green tip" loading="lazy"><figcaption>The wand I built</figcaption></figure>
+  <figure><img src="media/sky-wizard.jpg" width="1500" height="845" alt="Wizard holding a staff, drawn in pink dots" loading="lazy"><figcaption>A wizard with a staff</figcaption></figure>
+</section>
+</main>
+<footer class="band dark">
+  <p>Teodoro (Ted) Cui, electrical engineering student at BCIT. <a href="https://github.com/Auraturi">GitHub: Auraturi</a></p>
+</footer>
+</body>
+</html>
